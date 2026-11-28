@@ -271,9 +271,9 @@ It checks that a range fits its file, not that the words match. Spot-check a few
 
 ## 9 · Inventory, refreshed by machine
 
-<!-- AUTO:BEGIN · at `be3f5e4e` · base `be3f5e4e` · written by sync/bin/genetic-map.zsh · do not edit by hand -->
-Refreshed at commit `be3f5e4e` on 2026-11-28, from the `pre-commit` hook (`sync/hooks/pre-commit`),
-every time a commit adds or changes source. Baseline for 9.4: `be3f5e4e` (the hand-read snapshot).
+<!-- AUTO:BEGIN · at `cc823630` · base `cc823630` · written by sync/bin/genetic-map.zsh · do not edit by hand -->
+Refreshed at commit `cc823630` on 2026-11-28, from the `pre-commit` hook (`sync/hooks/pre-commit`),
+every time a commit adds or changes source. Baseline for 9.4: `cc823630` (the hand-read snapshot).
 Sections 1 to 8 above are hand-read (**read**); everything here is **ran**.
 
 ### 9.1 · Inventory
@@ -298,6 +298,6 @@ Sections 1 to 8 above are hand-read (**read**); everything here is **ran**.
 - `Terminal.swift`: `mobile/HostApp/iOS/Terminal.swift`, `shared/SSHKit/Sources/SSHTerminal/Terminal.swift`
 - `upload.js`: `library/src/client/upload.js`, `library/src/page/upload.js`
 
-### 9.4 · New genotypes since the last refresh, not yet classified in this Map (1)
-- `library/test/atlas-render.test.mjs` · unclassified
+### 9.4 · New genotypes since the last refresh, not yet classified in this Map (0)
+- none since `cc823630`.
 <!-- AUTO:END -->
