@@ -16,6 +16,12 @@ Recense adds along the way, a transcript, a translation, a summary, keeps a trac
 it came from. That's provenance, and it keeps the system honest about the difference between what you actually
 said and what a model merely guessed on your behalf.
 
+I wanted contradiction in a mind to be free to surface, and the way there was to align software with the
+energetics of nature, so that moving information stops feeling like a quarrel with oneself; we are, quite
+literally, made of what flows. Information keeps one identity through every transformation it undergoes, as
+matter does: solid to liquid to gas to plasma, and back again. What survives each crossing is the substance
+itself, five states deep and still the same.
+
 Nature sketched the way to a revelation I had. Water moves between solid, liquid, gas and plasma, and the
 same atoms carry through every one of those changes, rearranged yet kept whole, and running cleanly backward
 as forward. The question lands instead on how much technology has allowed typefaces to behave the way matter does.
@@ -151,16 +157,10 @@ should stand on its own footing rather than depend on the grid staying up or one
 I hold that bar as a thoroughly reasonable one to set. And so it should count as ordinary, the same way a
 building keeps a stairwell around even on the days the elevator works fine.
 
-## Every crossing the page owes, and the four nature skips
-Matter gives four states and eight named crossings, and the naming runs out exactly where matter stops going
-directly. Solid becomes liquid by melting and comes back by freezing, liquid becomes gas by vaporizing and comes
-back by condensing, solid reaches gas by subliming and returns by deposition, gas reaches plasma by ionizing and
-returns by recombining. Those eight cover every crossing nature performs on its own, and so they arrive with
-names already attached.
-
-Writing gets twelve. Ink, type, mark and voice each address each other directly, which means a page performs four
-crossings that matter leaves unnamed, and that missing vocabulary feels like the most honest signal available
-about how little of this ground anyone has walked yet. The four states, in the order the analogy assigns them:
+## Every crossing the page owes
+A page holds four states, and each one reaches every other directly. That makes twelve crossings, each paired
+with its way back; a crossing that runs in one direction only is a conversion rather than a change of state. The
+four states, in the order the analogy gives them:
 
 - **Ink, the solid.** Stroke geometry, pencil, a mark fixed to a position on a surface.
 - **Type, the liquid.** The markdown body, flowing, editable, indifferent to where on the page it sits.
@@ -168,39 +168,38 @@ about how little of this ground anyone has walked yet. The four states, in the o
 - **Voice, the plasma.** Speech, audio, prosody, timing, the highest-energy state and the one anchored to a
   moment rather than to a place.
 
-And the twelve crossings, each paired with its inverse, since a crossing that runs one direction only amounts to
-a conversion rather than a phase change:
+And the twelve crossings, where each one stands today:
 
-- **Melting, ink to type.** Handwriting becomes editable text. This one runs today, through Apple's on-device
+- **Ink to type.** Handwriting becomes editable text. This one runs today, through Apple's on-device
   Vision recogniser in `shared/inkocr.swift`, in English, French and Vietnamese. It behaves as a search index
   though, the recognised text filed beside the strokes so that ⌘F reaches them, which leaves the body of the
   page untouched and the crossing one-way.
-- **Freezing, type to ink.** A typed passage becomes a surface a pencil marks in place, strokes anchored to the
+- **Type to ink.** A typed passage becomes a surface a pencil marks in place, strokes anchored to the
   words underneath. Unbuilt, and the anchoring arithmetic for exactly this is where BUG-07 lives.
-- **Vaporizing, type to mark.** Typed text becomes range-addressable, highlightable, commentable. Partly
+- **Type to mark.** Typed text becomes range-addressable, highlightable, commentable. Partly
   standing, in the editor's highlight machinery.
-- **Condensing, mark to type.** A highlight collapses into a quoted block, a margin note settles into the
+- **Mark to type.** A highlight collapses into a quoted block, a margin note settles into the
   sentence it was about. Unbuilt.
-- **Subliming, ink to mark.** A circled region becomes a region-anchored comment directly, skipping recognition
+- **Ink to mark.** A circled region becomes a region-anchored comment directly, skipping recognition
   entirely, which matters most for the handwriting a recogniser declines to read. Unbuilt.
-- **Deposition, mark to ink.** A comment sets down as a stroke placed by hand on the page. Unbuilt.
-- **Ionizing, mark to voice.** A marked passage reads aloud, or a spoken aside attaches itself to a range.
+- **Mark to ink.** A comment sets down as a stroke placed by hand on the page. Unbuilt.
+- **Mark to voice.** A marked passage reads aloud, or a spoken aside attaches itself to a range.
   Partly standing.
-- **Recombining, voice to mark.** A spoken aside lands as a timestamped margin note rather than as body text.
+- **Voice to mark.** A spoken aside lands as a timestamped margin note rather than as body text.
   Unbuilt, and this is the one Apple's live transcript surface looks closest to having already solved.
-- **Type to voice, unnamed.** Text read aloud. Running today in `shared/draftpadlibrary.swift`, where
+- **Type to voice.** Text read aloud. Running today in `shared/draftpadlibrary.swift`, where
   `willSpeakRange` keeps the spoken word and the written word pointing at each other.
-- **Voice to type, unnamed.** Speech becomes editable text. Running today in `shared/speechcore.swift`, Apple's
+- **Voice to type.** Speech becomes editable text. Running today in `shared/speechcore.swift`, Apple's
   SpeechAnalyzer for the languages the system carries and the open ears for everything else.
-- **Ink to voice, unnamed.** Handwriting read aloud with the typed intermediate skipped. Unbuilt.
-- **Voice to ink, unnamed.** A spoken phrase pinned to a place on the page rather than to a moment in a
+- **Ink to voice.** Handwriting read aloud with the typed intermediate skipped. Unbuilt.
+- **Voice to ink.** A spoken phrase pinned to a place on the page rather than to a moment in a
   timeline. Unbuilt, and the hardest of the twelve to even picture, which tends to mean it rewards the
   picturing most.
 
 Four states also permit crossings that change the matter while leaving the state alone, the way heating water
 leaves it water. Translation, summary and rephrasing all sit there, and they run today across the transcription
-surface, each one adding a form linked back to the original under this repo's rule that the owner's words get
-transformed rather than replaced.
+surface, each one adding a form linked back to the original under the rule that a writer's words are
+transformed and kept, not replaced.
 
 Two conditions sit above any single crossing, and they describe the actual target better than the crossings do.
 Water holds a triple point, 0.01 °C at 611.657 pascals, where ice, liquid and vapour coexist in equilibrium, all
@@ -538,7 +537,7 @@ small, sandboxed things instead of one, written once and carried everywhere the 
 distributed entirely store-free, cheap enough that having ten of them costs about the same as having a single
 one. My own sitting with it so far stays too brief to know whether that's a WidgetKit-shaped problem, an
 App-Intents-shaped one, or something closer to Draftpad's own pattern, repeated smaller and many times over.
-It's new enough that a folder for it still waits to be created, under this repo's own rule that everything
+It's new enough that a folder for it still waits to be created, under the rule here that everything
 eventually earns one, and that either means the idea stays short of real yet, or that it marks the next boundary
 waiting to be drawn.
 
@@ -596,12 +595,6 @@ suffices or this needs to be designed around external storage from day one. If a
 rather hear it before the thing gets bought than after it's sitting on a desk being wrong expensively, and I've
 already paid once for guessing, an instructive enough tuition on its own.
 
-## Privacy
-Client matters never enter this repo. Secrets stay out of git: `.dev.vars`, `rclone.conf`, `.env`, wrangler's
-`.wrangler/` cache and the iOS device token are ignored.
-
----
-
 Every question above stands as a genuine one, and the whole project amounts to a vote of confidence in Apple's
 frameworks rather than a complaint about them, since betting the whole system on them, deliberately, counts as
 the actual point, a risk I'm naming out loud rather than quietly hoping goes unnoticed. What I keep coming back
@@ -613,8 +606,7 @@ before any conclusion gets drawn, an instinct for finding exactly where the one 
 sense for which problem earns attention first, and a plain resourcefulness that treats a closed door as one
 whose hinges still await a try. Finding any of this already solved somewhere out there would please me a great deal, and
 leaving it unsolved everywhere would still leave me preferring a precisely mapped boundary over one smoothed over
-and quietly called finished. That's a large part of why this stays public, open equally to me and to everyone
-else reading it.
+and quietly called finished.
 
 ## Still looking for the next one to try
 Read all together, this amounts to a running list of unconventional techniques I've picked up, turned over, and
