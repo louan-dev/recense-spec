@@ -112,13 +112,6 @@ ideas, is [the preface](PREFACE.md). It's the why, and everything past this poin
 happened once I tried building that why into something that runs.
 
 ## What keeps running when the grid fails
-Offline-first began as a running joke the world kept telling. Home wifi went missing for a year; a prepaid
-data plan liked to retire by Wednesday; planes, boats and a few fields of cows offered zero bars and strong
-opinions about it. Writing kept going anyway, so the quiet became the ordinary case, and the network became the
-guest who drops in, catches everyone up and leaves before dinner. Most software plans the other way round, with
-the network at home and the gaps as the surprise; here the gaps are home, and every bar of signal is a pleasant
-visit.
-
 The remote end of this carries a second, quieter purpose too. Writer's block famously lifts out in the
 countryside, at sea, somewhere in a national park, anywhere a network and a research framework both go quiet at
 once, which counts as a real and repeatable effect worth taking seriously rather than treating as coincidence. A
