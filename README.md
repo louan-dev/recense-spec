@@ -112,7 +112,7 @@ ideas, is [the preface](PREFACE.md). It's the why, and everything past this poin
 happened once I tried building that why into something that runs.
 
 ## What keeps running when the grid fails
-The remote end of this carries a second, quieter purpose too. Writer's block famously lifts out in the
+Going remote carries a quieter purpose too. Writer's block famously lifts out in the
 countryside, at sea, somewhere in a national park, anywhere a network and a research framework both go quiet at
 once, which counts as a real and repeatable effect worth taking seriously rather than treating as coincidence. A
 good idea rarely substantiates itself purely out of one person's own experience. It tends to come from many
