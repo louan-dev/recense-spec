@@ -680,6 +680,7 @@ Carry between devices, pairing and catch-up.
 - [FEAT-31 · Big uploads resume where they stopped, on every device](sync/FEAT-31-resumable-parts.md)
 - [FEAT-38 · Two-way intake: PullTube, Telegram and links land in Music from the Mac or the phone, and pull to refresh](sync/FEAT-38-two-way-intake.md)
 - [FEAT-40 · Gallery file actions: folders on Main, files in a link, link → Main, PullTube](sync/FEAT-40-gallery-file-actions.md)
+- [FEAT-47 · Pair prompt: Allow on a device you already use](sync/FEAT-47-pair-prompt.md)
 - [SEC-02 · Carry peer auth: a paired device proves its key, not its name](sync/SEC-02-carry-peer-auth.md)
 - [SEC-03 · A self-owned password manager: KDBX 4 vault, carried like any file](sync/SEC-03-password-manager.md)
 
