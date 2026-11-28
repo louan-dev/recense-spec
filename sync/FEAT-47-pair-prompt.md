@@ -15,7 +15,7 @@
   sets a short-lived `gask` cookie on the joiner, answers `{id}`. Expires in 5 min.
 - Joiner page polls `GET /pair/ask/<id>` every 2 s (cookie must match). On `allowed`, the Worker sets the
   `gdev` pass exactly as `claim` does, and the page goes to `/main/`.
-- Donor side: Main and the landing sheet poll `GET /main/api/pair/asks` (owner only) every 5 s while visible;
+- Donor side (one script, `library/src/client/pairprompt.js`, on Main and `/main/pair`): poll `GET /main/api/pair/asks` (owner only) every 5 s while visible;
   a waiting ask raises the sheet. `POST /main/api/pair/asks/<id>` {allow|deny}.
 - No new service, no database: R2 keys under `.pair/`, same as codes and devices.
 
