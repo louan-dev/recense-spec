@@ -1,0 +1,72 @@
+# FEAT-37 · Capture: keep moments of dialogue, study them, loop, export (one engine with FEAT-36)
+
+Amends FEAT-36 (Bug tape): a bug is a capture tagged `bug`.
+
+## Purpose
+- Keep a moment of dialogue after it is said, to study it: words, prose, subtext, energy, tone, delivery.
+- Dialogue = apps playing it and live talk in the room (microphone).
+- Works inside Recense and outside it.
+
+## Built `[x]`
+- Broadcast extension gets `.audioApp` of any app; drops `.video` (`mobile/ios/Broadcast/SampleHandler.swift:88-89`) (checked).
+- Host and extension talk through Keychain + Darwin notifications only; no App Group on the free team (`mobile/HostApp/iOS/Captions.swift`) (checked).
+- Mac screen + system audio to .mov: `strip/app.swift:1733-1790` (checked).
+
+- `ClipEdits` + `ClipRender` offline burn-in, S2 spike green on the Mac: `shared/clip/Sources/ClipKit/ClipRender.swift`, `ClipEdits.swift`; tests `shared/clip/Tests/ClipKitTests/RenderDrainTests.swift` (5 tests, 5 runs green) (checked 2026-11-18).
+  Findings (checked): `.dataPlayedBack` never fires in offline rendering, `.dataConsumed` does; `AUAudioUnit.latency` reads 0; head not delayed, tail not cut at rates 0.5-2.0 with 1x and 3x loops.
+  Not yet: iOS build of the package, P1 ClipWriter, P4 ClipPlayer.
+
+- P1 writer + ring: `shared/clip/Sources/ClipKit/ClipWriter.swift` (ring bound, scale, fps drop, kill-survival, keep-then-continue; `swift test` 11/0 x5).
+
+## Planned `[ ]`
+1. **P0 spikes** (kill criteria in the plan): S0 disk >= 4 GB; S1 Control Center + import; S2 offline render drain (Mac `swift test`);
+   S3 extension-to-host transfer without App Group; S4 HEVC 720 px at 10, 15, 24 fps with SpeechAnalyzer, 10 min, peak <= 50 MB;
+   S4b mic in the broadcast; S5 DRM; S6 one-broadcast premise (FEAT-36 P0). Untested = spike target, never the pick.
+2. **P1 Writer + ring.** `shared/clip/ClipWriter.swift`: fragmented MP4 segments of 30 s; ring window a parameter
+   (bug 2 min; study default 5 min); "keep that" saves pre-roll + after; a memory kill keeps every finished fragment.
+   Audio is never stepped down; video steps down first.
+3. **P2 One layout.** `library/Captures/<stamp>/{clip.mp4, lines.json, meta.json, edits.json}`, `device.json` only for bugs.
+   `meta.json`: {version, createdAt, source: broadcast|import, tags[], mode: device|sync|share, hasMic, durationMs, lang}.
+   Default mode: device for other apps' audio; sync for `bug` (FEAT-36 r8). Share is an explicit act per item with a copyright notice.
+4. **P3 Words.** `lines.json` timed in clip time; broadcast: from Captions as shown; imports: offline transcription of the file.
+5. **P4 Edit + study.** `ClipEdits` (versioned JSON): trims, A-B loops (count or infinite), rate 0.5-2.0 with pitch preserved.
+   `ClipPlayer` (AVAudioEngine; video slaved through `Transport`, ShowsModel.swift:8; drift limit from FEAT-04).
+   Study = FEAT-23 media note on the capture, line notes on its lines. No EQ, no Key shift (purpose: dialogue).
+6. **P5 Burn-in export.** `ClipRender`: offline manual rendering to .m4a, partial then rename, `ExportJobs`/`ExportGate`.
+   Drain rule: expected frames = ceil(sum(segment frames) / rate); loop until framesWritten >= expected AND player completion fired, then render the engine latency tail.
+7. **P6 Inside Recense.** A moment is a reference: `recense://<key>?t=<s>` + range (FEAT-23); no second copy.
+8. **P7 Fallback + future.** Control Center recording + import (stops while Listen runs, assumed). ScreenCaptureKit behind `#available(iOS 27)` (iOS 26 devices today).
+
+## Invariants (a test can check)
+- Exported frame count within 1 render block of expected for rate in {0.5, 0.75, 1, 1.5, 2} and loops.
+- A ring never exceeds its bound; every finished segment plays after a killed writer.
+- `lines.json` times fall inside `durationMs`.
+- `mode == device` files never appear in the sync set (the hub library, FEAT-18 H2).
+
+## Planned code layout and tests
+`shared/clip/{ClipWriter,ClipEdits,ClipPlayer,ClipRender}.swift`; `mobile/HostApp/iOS/Capture.swift` (glue);
+tests: `shared/clip/Tests/render_drain`, `ring_bound`, `sync_mode` (names planned). SampleHandler/Listen/Captions: changed by FEAT-36 only.
+
+## Home (required)
+`home: shared/clip/`. Everything else is glue.
+
+## Embodiments (required)
+- Mac: n/a for capture (keeps `strip/app.swift:1733`); `ClipEdits`/`ClipRender` compiled by `strip/` later.
+- iPhone: `[ ]`. iPad: `[ ]`. Web: n/a (no self-owned capture API).
+
+## Debug-channel events (required)
+`clip.start clip.segment clip.ring clip.keep clip.import clip.render clip.error` → `~/Recense/logs/clip.jsonl`.
+
+## Device checks (required)
+- iPhone and iPad through iPhone Mirroring, Wi-Fi off: capture Safari, a podcast app, a DRM app with Recense foreground then background; screenshot each; DRM silence reported.
+- Say a line aloud (mic on), tap "keep that", clip contains the line with its words.
+- Loop A-B, slow to 0.75, export .m4a; `ffprobe` duration matches; plays in airplane mode.
+- Measurements: peak MB, CPU %, battery %/h (30 min), taps to start.
+
+## Outside services (offline gate)
+None at the moment of use. Setup: none. Other devices: the hub library (FEAT-18 H2) or AirDrop, catch-up only, self-hosted path first; Carry was abandoned 2026-11-19.
+
+## Risks
+Copyright of third-party audio (device-only default, share explicit); broadcast "No longer supported" from iOS 27 (`RPBroadcastExtension.h:120`);
+Jetsam (50 MB, assumption); DRM silence; two work streams on SampleHandler.swift; mic permission friction.
+Facts checked 2026-11-18: SCClipBufferingOutput max 15 s; ScreenCaptureKit on iOS is ios(27.0) only (iPhoneOS27.2.sdk headers).
