@@ -18,9 +18,7 @@ said and what a model merely guessed on your behalf.
 
 I wanted contradiction in a mind to be free to surface, and the way there was to align software with the
 energetics of nature, so that moving information stops feeling like a quarrel with oneself; we are, quite
-literally, made of what flows. Information keeps one identity through every transformation it undergoes, as
-matter does: solid to liquid to gas to plasma, and back again. What survives each crossing is the substance
-itself, five states deep and still the same.
+literally, made of what flows.
 
 Nature sketched the way to a revelation I had. Water moves between solid, liquid, gas and plasma, and the
 same atoms carry through every one of those changes, rearranged yet kept whole, and running cleanly backward
