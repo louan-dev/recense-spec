@@ -17,6 +17,8 @@ Amends FEAT-36 (Bug tape): a bug is a capture tagged `bug`.
   Not yet: iOS build of the package, P1 ClipWriter, P4 ClipPlayer.
 
 - P1 writer + ring: `shared/clip/Sources/ClipKit/ClipWriter.swift` (ring bound, scale, fps drop, kill-survival, keep-then-continue; `swift test` 11/0 x5).
+- P8 web slice: `library/src/client/audiofromvideo.js:300` (`extract`: MP4/MOV box reader, AAC + ALAC passthrough from plain, QuickTime v1 and fragmented files; v2 entries parsed, untested; no-sound → null); control **Save audio** on the upload sheet (`library/src/client/upload.js:57`), kept offline by `library/src/client/mainsw.js:18`; tests `library/test/audiofromvideo.test.mjs` (11), `ui.test.mjs` "FEAT-37 P8" (5 runs green), `offline.test.mjs` (Chromium) (checked 2026-11-28).
+  Not yet: Mac strip drag-in and iOS Share → "Open with Recense" glue, `library/Captures/<stamp>/` placement and P3 words on the new file, WebCodecs re-encode of non-AAC sound, WebKit/Safari run, spike S7 on a real device recording.
 
 ## Planned `[ ]`
 1. **P0 spikes** (kill criteria in the plan): S0 disk >= 4 GB; S1 Control Center + import; S2 offline render drain (Mac `swift test`);
@@ -37,7 +39,7 @@ Amends FEAT-36 (Bug tape): a bug is a capture tagged `bug`.
 7. **P6 Inside Recense.** A moment is a reference: `recense://<key>?t=<s>` + range (FEAT-23); no second copy.
 8. **P7 Fallback + future.** Control Center recording + import (stops while Listen runs, assumed). ScreenCaptureKit behind `#available(iOS 27)` (iOS 26 devices today).
 
-9. **P8 Screen recording → audio file (uploaded conversion)** (owner, 2026-11-28: "spec screen recording to audio file", "uploaded conversion").
+9. **P8 Screen recording → audio file (uploaded conversion)** `[~]` web slice built (see Built) (owner, 2026-11-28: "spec screen recording to audio file", "uploaded conversion").
    - Input: any screen recording handed to Recense (Control Center .mp4/.mov, Mac screenshot-tool .mov, a capture's `clip.mp4`),
      arriving by Share → "Open with Recense" (FEAT-03), drag onto the Mac strip, or the Gallery upload.
    - Output: `library/Captures/<stamp>/audio.m4a` beside the P2 layout; `meta.json` `source: import`; video kept only if the owner keeps it.
