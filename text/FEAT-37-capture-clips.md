@@ -37,7 +37,29 @@ Amends FEAT-36 (Bug tape): a bug is a capture tagged `bug`.
 7. **P6 Inside Recense.** A moment is a reference: `recense://<key>?t=<s>` + range (FEAT-23); no second copy.
 8. **P7 Fallback + future.** Control Center recording + import (stops while Listen runs, assumed). ScreenCaptureKit behind `#available(iOS 27)` (iOS 26 devices today).
 
+9. **P8 Screen recording → audio file (uploaded conversion)** (owner, 2026-11-28: "spec screen recording to audio file", "uploaded conversion").
+   - Input: any screen recording handed to Recense (Control Center .mp4/.mov, Mac screenshot-tool .mov, a capture's `clip.mp4`),
+     arriving by Share → "Open with Recense" (FEAT-03), drag onto the Mac strip, or the Gallery upload.
+   - Output: `library/Captures/<stamp>/audio.m4a` beside the P2 layout; `meta.json` `source: import`; video kept only if the owner keeps it.
+   - **Amended 2026-11-28 (owner, paraphrased: it should simply work on the online and offline web mirror too):**
+     one converter for every surface, `library/src/client/audiofromvideo.js`: a small hand-written MP4/MOV box reader that copies
+     the audio track into an .m4a in the browser (no upload, no server, no third-party library). It runs in the Gallery web app online,
+     offline from the cached PWA (`mainsw.js`, `keepoffline.js`, FEAT-33), and in the Mac and iOS apps through the bundled client,
+     so all embodiments share one source. Entry point on the web: the existing upload sheet (`upload.js`) gains **Save audio** for a video file.
+     Method: in-browser remux over AVFoundation-per-platform and over a Worker conversion · evidence: one locus (parity law), works with
+     no network, no re-encode; the Worker route would need the network (offline gate). Non-AAC audio: WebCodecs `AudioEncoder` to AAC where
+     the browser has it (assumed Safari 26+, untested), else a plain message.
+     The AVFoundation line below is kept per Article 8 as the native fallback if the JS remux fails spike S7 on a device.
+   - Method: AVFoundation audio-track passthrough (`AVAssetExportSession`, AppleM4A, no re-encode) over ffmpeg re-encode ·
+     evidence: native on Mac, iPhone and iPad with no binary to ship (ffmpeg is Mac-only, `shared/mediadownload.swift:4`); passthrough keeps
+     the AAC bytes unchanged (assumed; spike S7 proves it with `ffprobe` codec + sample count equal). Non-AAC audio falls back to an AAC re-encode.
+   - Runs through `ExportJobs` (`shared/exportjobs.swift:55`, one at a time); partial file, then rename; nothing is lost if the app is killed.
+   - Words: P3 offline transcription runs on the new audio, so the file opens with its transcript (FEAT-42).
+   - Control: a **Save audio** button on the capture's sheet, plus the Share-sheet entry; also reachable by menu and voice ("save the audio").
+   - No audio track: a plain message ("This recording has no sound"), no empty file.
+
 ## Invariants (a test can check)
+- P8: the exported audio duration is within 50 ms of the source audio track; passthrough keeps codec and sample count; a recording with no audio track creates no file.
 - Exported frame count within 1 render block of expected for rate in {0.5, 0.75, 1, 1.5, 2} and loops.
 - A ring never exceeds its bound; every finished segment plays after a killed writer.
 - `lines.json` times fall inside `durationMs`.
