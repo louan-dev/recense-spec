@@ -629,7 +629,7 @@ Each part of the app is described here, together with the research behind its de
 
 Reading is begun with the [preface](PREFACE.md). Where each part lives is shown in the [genetic map](GENETIC-MAP.md) and its two figures.
 
-## [ui/](ui/)
+## [atlas/](atlas/)
 The interface as the code draws it now, drawn by the code itself.
 
 ## [editor/](editor/)
