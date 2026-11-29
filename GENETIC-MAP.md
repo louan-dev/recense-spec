@@ -271,16 +271,16 @@ It checks that a range fits its file, not that the words match. Spot-check a few
 
 ## 9 · Inventory, refreshed by machine
 
-<!-- AUTO:BEGIN · at `c277992e` · base `c277992e` · written by sync/bin/genetic-map.zsh · do not edit by hand -->
-Refreshed at commit `c277992e` on 2026-11-28, from the `pre-commit` hook (`sync/hooks/pre-commit`),
-every time a commit adds or changes source. Baseline for 9.4: `c277992e` (the hand-read snapshot).
+<!-- AUTO:BEGIN · at `985d7f95` · base `985d7f95` · written by sync/bin/genetic-map.zsh · do not edit by hand -->
+Refreshed at commit `985d7f95` on 2026-11-28, from the `pre-commit` hook (`sync/hooks/pre-commit`),
+every time a commit adds or changes source. Baseline for 9.4: `985d7f95` (the hand-read snapshot).
 Sections 1 to 8 above are hand-read (**read**); everything here is **ran**.
 
 ### 9.1 · Inventory
 - `shared/`: 118 tracked source files
 - `strip/`: 35 tracked source files
 - `mobile/`: 77 tracked source files
-- `editor/`: 113 tracked source files
+- `editor/`: 115 tracked source files
 - `library/`: 105 tracked source files
 - `sync/`: 54 tracked source files
 
@@ -298,6 +298,7 @@ Sections 1 to 8 above are hand-read (**read**); everything here is **ran**.
 - `Terminal.swift`: `mobile/HostApp/iOS/Terminal.swift`, `shared/SSHKit/Sources/SSHTerminal/Terminal.swift`
 - `upload.js`: `library/src/client/upload.js`, `library/src/page/upload.js`
 
-### 9.4 · New genotypes since the last refresh, not yet classified in this Map (1)
-- `editor/test/bug37-resume-two-returns.test.mjs` · unclassified
+### 9.4 · New genotypes since the last refresh, not yet classified in this Map (2)
+- `editor/src/digest.js` · unclassified
+- `editor/test/feat48-digest.test.mjs` · unclassified
 <!-- AUTO:END -->

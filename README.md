@@ -639,6 +639,7 @@ Draft: writing, ink and pages.
 - [FEAT-13 · Show page file actions: "+" adds, ··· moves and removes, rows show a thumbnail](editor/FEAT-13-show-page-file-actions.md)
 - [FEAT-26 · Paste as Text: any copied file becomes editable text](editor/FEAT-26-paste-as-text.md)
 - [FEAT-45 · The still: audio that holds a picture, on the woven page](editor/FEAT-45-the-still.md)
+- [FEAT-48 · Digest and synopsis: checklists, agenda, outline, phrases, offline](editor/FEAT-48-page-digest.md)
 - [UI-12 · The editor at a local path: offline by default, sync on a drip](editor/UI-12-offline-editor-local.md)
 - [UI-14 · Draft page ends: no dead end, either hand; the Content Manager](editor/UI-14-page-ends.md)
 - [UI-15 · Two rooms: Home is now and decide; Library is where things live](editor/UI-15-two-rooms.md)
