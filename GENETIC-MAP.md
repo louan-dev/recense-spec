@@ -271,9 +271,9 @@ It checks that a range fits its file, not that the words match. Spot-check a few
 
 ## 9 · Inventory, refreshed by machine
 
-<!-- AUTO:BEGIN · at `ad46075c` · base `ad46075c` · written by sync/bin/genetic-map.zsh · do not edit by hand -->
-Refreshed at commit `ad46075c` on 2026-11-28, from the `pre-commit` hook (`sync/hooks/pre-commit`),
-every time a commit adds or changes source. Baseline for 9.4: `ad46075c` (the hand-read snapshot).
+<!-- AUTO:BEGIN · at `9692e2c3` · base `9692e2c3` · written by sync/bin/genetic-map.zsh · do not edit by hand -->
+Refreshed at commit `9692e2c3` on 2026-11-28, from the `pre-commit` hook (`sync/hooks/pre-commit`),
+every time a commit adds or changes source. Baseline for 9.4: `9692e2c3` (the hand-read snapshot).
 Sections 1 to 8 above are hand-read (**read**); everything here is **ran**.
 
 ### 9.1 · Inventory
@@ -281,7 +281,7 @@ Sections 1 to 8 above are hand-read (**read**); everything here is **ran**.
 - `strip/`: 35 tracked source files
 - `mobile/`: 77 tracked source files
 - `editor/`: 115 tracked source files
-- `library/`: 105 tracked source files
+- `library/`: 106 tracked source files
 - `sync/`: 54 tracked source files
 
 ### 9.2 · Byte-identical pairs (sha256)
@@ -298,6 +298,6 @@ Sections 1 to 8 above are hand-read (**read**); everything here is **ran**.
 - `Terminal.swift`: `mobile/HostApp/iOS/Terminal.swift`, `shared/SSHKit/Sources/SSHTerminal/Terminal.swift`
 - `upload.js`: `library/src/client/upload.js`, `library/src/page/upload.js`
 
-### 9.4 · New genotypes since the last refresh, not yet classified in this Map (0)
-- none since `ad46075c`.
+### 9.4 · New genotypes since the last refresh, not yet classified in this Map (1)
+- `library/test/device-env.test.mjs` · unclassified
 <!-- AUTO:END -->
