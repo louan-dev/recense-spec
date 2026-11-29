@@ -125,7 +125,9 @@ Each cluster names its PARITY block (`docs/specs/PARITY.md`). Blocks are added b
 - Stale pointer: `library/src/client/cadence.js:2` names `recense/recense/recense.swift`, which no longer exists.
 - The Mac now calls the ShowsKit `Cadence` (`strip/recense.swift:16` imports ShowsKit; no second `enum Cadence` in `strip/recense.swift`, **ran**). `docs/specs/PARITY.md` still says "`WordsView` + `Cadence` (second copy)". **Probably stale; untested.**
 - Web light: `library/src/client/gallery.js` is a separate JS copy (`docs/specs/PARITY.md:11`).
-- No code constant implements any sync tolerance. "25 ms lock" is recorded as untested in `docs/specs/FEAT-07-search-pill-haptic-ruler.md:241`. The specs now say 30 ms target, 40 ms blocks (commit `8f9b3dd`).
+- No code constant implements any sync tolerance. The specs say 25 ms lock, 50 ms stress (owner 2026-11-28:
+  "25/50"); the 30 ms target and 40 ms blocks (commit `8f9b3dd`) are superseded. Still unmeasured:
+  `docs/specs/FEAT-07-search-pill-haptic-ruler.md:241`.
 - Tag: `DRIFTED TWIN → keep, add vector test` (guard exists for `fit`/`pin`).
 - PARITY row: Transcript view + light (`docs/specs/PARITY.md:11`); no registry block yet. Proposed: `home: shared/ShowsKit/Sources/ShowsKit/Cadence/ library/src/client/cadence.js`.
 

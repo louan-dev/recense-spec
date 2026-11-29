@@ -235,7 +235,7 @@ every detent also snaps the bead and flashes the value.
 |---|---|---|
 | `GLIDE = 12` in `homebar.js` | Exists, at `library/src/client/homebar.js:1468` (not in `editor/`). It is a **count of scroll steps** that marks a trackpad's momentum glide, not a time or a distance. It has nothing to do with the sound curve. | **proven** (as a constant); the plan's use of it is **unsupported** |
 | "381/381 song parity" for Cadence | One line in a local progress note; the harness was in a temporary scratch folder and is not in the repo. `main` uses a different route (cadence.js in JavaScriptCore, FEAT-20). 382 voice measures exist on the Mac, which fits the count. | **untested** from this repo |
-| "≤ 25 ms" cross-device playback lock | No code and no measurement in `shared/`, `strip/` or `mobile/`. The nearest numbers are different things: the 50 ms allowance against the Mac (FEAT-20) and 0.186 s Bluetooth latency (BUG-12). | **untested** |
+| "≤ 25 ms" cross-device playback lock | Now the spec limit: 25 ms lock, 50 ms stress (owner 2026-11-28: "25/50"; FEAT-04, FEAT-20). Still no code and no measurement in `shared/`, `strip/` or `mobile/`. Bluetooth latency (0.186 s, BUG-12) is a different thing. | **untested** |
 | "sub-15 ms" link latency | `shared/p2ptransport.swift` measures no latency. | **untested** |
 | The 24-byte clock tick format | No such type on `main`. | **untested** (not found); belongs to the sync spec |
 
