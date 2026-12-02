@@ -2,6 +2,7 @@
 
 Recense is an offline-first and ergonomically adaptable theatre across languages and borders. Reading, writing and listening are carried on independent of a network through rearrangement, annotation, association, and further composition. Changes are synced once a network becomes accessible.
 
+I recalibrate the sync code to the energetics in us, and the standard I hold the system's authorship to is fidelity. Where format-bound applications partition the successive compositions of a concept, Recense allows each cognitive refraction to coexist in a single file as a variation of one thematic thread, so ideation emerges organically from the bigger picture instead of arising in isolation across formats.
 
 Underneath the three states sits one system in three states, held together less by any single piece than by the relationship running between
 them: the strip on your Mac, the library in your cloud, and the sync that keeps the two honest with each other.
@@ -12,9 +13,6 @@ Type a sentence on an touchscreen, continue on a keyboard, and then finish it by
 page moving through three states rather than three documents quietly drifting apart from each other. Anything
 added along the way, a transcript, a translation, a summary, keeps a traceable edge back to exactly what
 it came from. That's provenance, and it keeps the system honest.
-
-I recalibrate the sync code to the energetics in us, and the standard I hold the system's authorship to is fidelity. Where format-bound applications partition the successive compositions of a concept, Recense allows each cognitive refraction to coexist in a single file as a variation of one thematic thread, so ideation emerges organically from the bigger picture instead of arising in isolation across formats.
-
 
 Nature sketched the way to a revelation. Water moves between solid, liquid, gas and plasma, and the
 same atoms carry through every one of those changes, rearranged yet kept whole, and running cleanly backward
