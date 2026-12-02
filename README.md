@@ -13,7 +13,7 @@ page moving through three states rather than three documents quietly drifting ap
 added along the way, a transcript, a translation, a summary, keeps a traceable edge back to exactly what
 it came from. That's provenance, and it keeps the system honest.
 
-I recalibrate the sync code to the energetics in us, and the standard I hold the system's authorship to is fidelity. Where ordinary utility systems partition the successive compositions of a concept, Recense holds them as one, keeping intact the very thread that makes up the bigger picture, so organic thoughts can emerge from the whole instead of arising in isolation across formats.
+I recalibrate the sync code to the energetics in us, and the standard I hold the system's authorship to is fidelity. Where ordinary utility systems partition the successive compositions of a concept, Recense holds each cognitive refraction as a variation of one thematic thread, so ideation emerges organically from the bigger picture instead of arising in isolation across formats.
 
 
 Nature sketched the way to a revelation. Water moves between solid, liquid, gas and plasma, and the
