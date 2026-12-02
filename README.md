@@ -3,28 +3,24 @@
 Recense is an offline-first and ergonomically adaptable theatre across languages and borders. Reading, writing and listening are carried on independent of a network through rearrangement, annotation, association, and further composition. Changes are synced once a network becomes accessible.
 
 
-One system in three states, held together less by any single piece than by the relationship running between
+Underneath the three states sits one system in three states, held together less by any single piece than by the relationship running between
 them: the strip on your Mac, the library in your cloud, and the sync that keeps the two honest with each other.
 The network earns an occasional role, improving things on the days it shows up, and offline stays the baseline
 everything else actually runs on.
 
-Underneath the three states sits one relationship worth being precise about, which is that a thought behaves like
-one piece of matter, and treating it as a file is where most other tools quietly go wrong. Start a sentence by
-hand on an iPad, carry it to a Mac keyboard, finish it by voice in a car, and so Recense treats all three as one
+Type a sentence on an touchscreen, continue on a keyboard, and then finish it by voice; Recense treats all three as one
 page moving through three states rather than three documents quietly drifting apart from each other. Anything
-Recense adds along the way, a transcript, a translation, a summary, keeps a traceable edge back to exactly what
-it came from. That's provenance, and it keeps the system honest about the difference between what you actually
-said and what a model merely guessed on your behalf.
+added along the way, a transcript, a translation, a summary, keeps a traceable edge back to exactly what
+it came from. That's provenance, and it keeps the system honest.
 
-I wanted contradiction in a mind to be free to surface, and the way there was to align software with the
-energetics of nature, so that moving information stops feeling like a quarrel with oneself; we are, quite
-literally, made of what flows.
+I recalibrate the sync code to the energetics in us, and the standard I hold the system's authorship to is fidelity. Where ordinary utility systems partition the successive compositions of a concept, Recense holds them as one, keeping intact the very thread that makes up the bigger picture, so organic thoughts can emerge from the whole instead of arising in isolation across formats.
 
-Nature sketched the way to a revelation I had. Water moves between solid, liquid, gas and plasma, and the
+
+Nature sketched the way to a revelation. Water moves between solid, liquid, gas and plasma, and the
 same atoms carry through every one of those changes, rearranged yet kept whole, and running cleanly backward
 as forward. The question lands instead on how much technology has allowed typefaces to behave the way matter does.
 
-Coming to this question through matter rather than software makes it all the more intriguing, because transformations of this kind are already part of the conditions that make expression possible. Water circulates through the body, exchanging heat, passing between environments, participating in the delicate arrangements that sustain life. Further inward, a thought gathers, disperses, encounters something of itself in another thought, and reassembles into a shape its earlier arrangement could scarcely have anticipated. Much of what eventually finds its way onto a page has already lived through several forms before arriving there.
+Coming to the revelation through physiology rather than software makes it all the more intriguing, because transformations of this kind are already part of the conditions that make expression possible. Water circulates through the body, exchanging heat, passing between environments, participating in the delicate arrangements that sustain life. Further inward, a thought gathers, disperses, encounters something of itself in another thought, and reassembles into a shape its earlier arrangement could scarcely have anticipated. Much of what eventually finds its way onto a page has already lived through several forms before arriving there.
 
 The earliest instruments afforded a hand a surface, a material, and a direction in which to move. Much of the tradition that grew around those instruments inherited their physical circumstances, and some of that inheritance has survived considerably longer than the circumstances themselves. Writing remains largely conceived as a sedentary act, as though the body were somewhere to keep still while a thought arrived in its finished form.
 
