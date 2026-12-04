@@ -2,7 +2,7 @@
 
 Recense is an offline-first and ergonomically adaptable theatre across languages and borders. Reading, writing and listening are carried on independent of a network through rearrangement, annotation, association, and further composition. Changes are synced once a network becomes accessible.
 
-I recalibrate the sync code to the energetics in us, and the standard I hold the system's authorship to is fidelity. Where format-bound applications partition the successive compositions of a concept, Recense allows each cognitive refraction to coexist in a single file as a variation of one thematic thread, so ideation emerges organically from the bigger picture instead of arising in isolation across formats.
+I recalibrate the sync code to planetary energetics, and the standard I hold the system's authorship to is fidelity. Where format-bound applications partition the successive compositions of a concept, Recense allows each cognitive refraction to coexist in a single file as a variation of one thematic thread, so ideation emerges organically from the bigger picture instead of arising in isolation across formats.
 
 Underneath the three states sits one system in three states, held together less by any single piece than by the relationship running between
 them: the strip on your Mac, the library in your cloud, and the sync that keeps the two honest with each other.
@@ -25,7 +25,7 @@ The earliest instruments afforded a hand a surface, a material, and a direction 
 Each sense lends its own expressive possibilities to what passes through it. A thought spoken finds shapes a thought typed may leave untouched, and a thought drawn discovers others again. Each lends its own temperature and color to something whose identity can carry through all three, gathering a little more of itself with every transformation.
 
 The entropy inside a person keeps moving regardless, and software systems, I noticed, juxtapose
-neural activity shifting states continuously, the movements a
+continuously shifting states in us; the movements a
 body makes in answer to being alive, the smaller movements
 happening further in that make iteration possible at all, every one of them fluid, every one of them
 reversible, and together they amount to the actual gift that lets a person imprint any form of their
